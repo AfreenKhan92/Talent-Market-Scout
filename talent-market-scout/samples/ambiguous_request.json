@@ -1,0 +1,31 @@
+{
+  "sample_notice": "SIMULATED FIXTURE \u2014 Adzuna credentials were unavailable when this sample was generated. The job postings below are synthetic and must not be presented as real market evidence. The LangGraph workflow, analysis calculations and report format are real.",
+  "input": {
+    "role": "Engineer",
+    "location": "Texas",
+    "seniority": null,
+    "work_mode": null,
+    "currency": null,
+    "date_range": 30
+  },
+  "clarification": {
+    "required": true,
+    "questions": [
+      {
+        "id": "q-role",
+        "field": "role",
+        "question": "What specific Engineer discipline are you hiring for? For example: Backend Engineer, Data Engineer, Mechanical Engineer."
+      },
+      {
+        "id": "q-location",
+        "field": "location",
+        "question": "Which city or metro area should I search near Texas? For example: Austin, Dallas, Houston."
+      }
+    ],
+    "answers": {
+      "role": "Backend Engineer",
+      "location": "Austin, Texas"
+    },
+    "resumed_thread_id": "sample-ambiguous"
+  }
+}

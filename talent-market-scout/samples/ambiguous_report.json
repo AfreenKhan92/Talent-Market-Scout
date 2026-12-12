@@ -1,0 +1,350 @@
+{
+  "sample_notice": "SIMULATED FIXTURE \u2014 Adzuna credentials were unavailable when this sample was generated. The job postings below are synthetic and must not be presented as real market evidence. The LangGraph workflow, analysis calculations and report format are real.",
+  "generated_at": "2026-12-12T20:09:21.460045+00:00",
+  "input": {
+    "role": "Engineer",
+    "location": "Texas",
+    "seniority": null,
+    "work_mode": null,
+    "currency": null,
+    "date_range": 30
+  },
+  "clarification": {
+    "required": true,
+    "questions": [
+      {
+        "id": "q-role",
+        "field": "role",
+        "question": "What specific Engineer discipline are you hiring for? For example: Backend Engineer, Data Engineer, Mechanical Engineer."
+      },
+      {
+        "id": "q-location",
+        "field": "location",
+        "question": "Which city or metro area should I search near Texas? For example: Austin, Dallas, Houston."
+      }
+    ],
+    "answers": {
+      "role": "Backend Engineer",
+      "location": "Austin, Texas"
+    },
+    "resumed_thread_id": "sample-ambiguous"
+  },
+  "report": {
+    "role": "Backend Engineer",
+    "location": "Austin, Texas",
+    "summary": "10 unique relevant postings from 10 employers were found for Backend Engineer in Austin, Texas. The most requested skill is AWS (10 of 10 postings). The median disclosed annual salary is $150,000 (100% of postings disclosed usable salary).",
+    "demand": {
+      "total_postings": 10,
+      "unique_employers": 10,
+      "postings_last_14_days": 9,
+      "postings_last_30_days": 9,
+      "median_posting_age_days": 7.5,
+      "top_employers": [
+        {
+          "employer": "Longhorn Systems",
+          "posting_count": 1
+        },
+        {
+          "employer": "Bluebonnet Cloud",
+          "posting_count": 1
+        },
+        {
+          "employer": "Austin Data Works",
+          "posting_count": 1
+        },
+        {
+          "employer": "Hill Country Tech",
+          "posting_count": 1
+        },
+        {
+          "employer": "Capitol Platforms",
+          "posting_count": 1
+        }
+      ]
+    },
+    "compensation": {
+      "target_currency": "USD",
+      "period": "annual",
+      "sample_size": 10,
+      "total_postings": 10,
+      "disclosure_rate": 1.0,
+      "median": 150000.0,
+      "p25": 141000.0,
+      "p75": 163750.0,
+      "excluded_missing": 0,
+      "excluded_predicted": 0,
+      "excluded_currency": 0,
+      "excluded_unparseable": 0,
+      "limitations": []
+    },
+    "top_skills": [
+      {
+        "skill": "AWS",
+        "posting_count": 10,
+        "share": 1.0,
+        "posting_ids": [
+          "sample-backend-engineer-1",
+          "sample-backend-engineer-10",
+          "sample-backend-engineer-2",
+          "sample-backend-engineer-3",
+          "sample-backend-engineer-4",
+          "sample-backend-engineer-5",
+          "sample-backend-engineer-6",
+          "sample-backend-engineer-7",
+          "sample-backend-engineer-8",
+          "sample-backend-engineer-9"
+        ]
+      },
+      {
+        "skill": "Docker",
+        "posting_count": 10,
+        "share": 1.0,
+        "posting_ids": [
+          "sample-backend-engineer-1",
+          "sample-backend-engineer-10",
+          "sample-backend-engineer-2",
+          "sample-backend-engineer-3",
+          "sample-backend-engineer-4",
+          "sample-backend-engineer-5",
+          "sample-backend-engineer-6",
+          "sample-backend-engineer-7",
+          "sample-backend-engineer-8",
+          "sample-backend-engineer-9"
+        ]
+      },
+      {
+        "skill": "Kubernetes",
+        "posting_count": 10,
+        "share": 1.0,
+        "posting_ids": [
+          "sample-backend-engineer-1",
+          "sample-backend-engineer-10",
+          "sample-backend-engineer-2",
+          "sample-backend-engineer-3",
+          "sample-backend-engineer-4",
+          "sample-backend-engineer-5",
+          "sample-backend-engineer-6",
+          "sample-backend-engineer-7",
+          "sample-backend-engineer-8",
+          "sample-backend-engineer-9"
+        ]
+      },
+      {
+        "skill": "PostgreSQL",
+        "posting_count": 10,
+        "share": 1.0,
+        "posting_ids": [
+          "sample-backend-engineer-1",
+          "sample-backend-engineer-10",
+          "sample-backend-engineer-2",
+          "sample-backend-engineer-3",
+          "sample-backend-engineer-4",
+          "sample-backend-engineer-5",
+          "sample-backend-engineer-6",
+          "sample-backend-engineer-7",
+          "sample-backend-engineer-8",
+          "sample-backend-engineer-9"
+        ]
+      },
+      {
+        "skill": "Python",
+        "posting_count": 10,
+        "share": 1.0,
+        "posting_ids": [
+          "sample-backend-engineer-1",
+          "sample-backend-engineer-10",
+          "sample-backend-engineer-2",
+          "sample-backend-engineer-3",
+          "sample-backend-engineer-4",
+          "sample-backend-engineer-5",
+          "sample-backend-engineer-6",
+          "sample-backend-engineer-7",
+          "sample-backend-engineer-8",
+          "sample-backend-engineer-9"
+        ]
+      },
+      {
+        "skill": "REST APIs",
+        "posting_count": 10,
+        "share": 1.0,
+        "posting_ids": [
+          "sample-backend-engineer-1",
+          "sample-backend-engineer-10",
+          "sample-backend-engineer-2",
+          "sample-backend-engineer-3",
+          "sample-backend-engineer-4",
+          "sample-backend-engineer-5",
+          "sample-backend-engineer-6",
+          "sample-backend-engineer-7",
+          "sample-backend-engineer-8",
+          "sample-backend-engineer-9"
+        ]
+      }
+    ],
+    "insights": [
+      {
+        "finding": "AWS is requested in 10 postings.",
+        "confidence": "Medium",
+        "supporting_posting_count": 10,
+        "explanation": "100% of the analysed postings mention AWS; supporting posting ids are included in the report."
+      },
+      {
+        "finding": "Docker is requested in 10 postings.",
+        "confidence": "Medium",
+        "supporting_posting_count": 10,
+        "explanation": "100% of the analysed postings mention Docker; supporting posting ids are included in the report."
+      },
+      {
+        "finding": "Kubernetes is requested in 10 postings.",
+        "confidence": "Medium",
+        "supporting_posting_count": 10,
+        "explanation": "100% of the analysed postings mention Kubernetes; supporting posting ids are included in the report."
+      },
+      {
+        "finding": "Median disclosed annual salary is $150,000.",
+        "confidence": "Medium",
+        "supporting_posting_count": 10,
+        "explanation": "Calculated from 10 usable salary observation(s), 100% of postings."
+      },
+      {
+        "finding": "10 unique employers posted 10 relevant roles.",
+        "confidence": "Medium",
+        "supporting_posting_count": 10,
+        "explanation": "Employer breadth is based on normalized employer names in the analysed postings."
+      }
+    ],
+    "recommendations": [
+      {
+        "action": "Publish a transparent salary band and prioritise the most requested skills.",
+        "suggested_job_title": "Backend Engineer",
+        "suggested_salary_band": "$141,000 \u2013 $163,750 per year (median $150,000)",
+        "skills_to_prioritize": [
+          "AWS",
+          "Docker",
+          "Kubernetes",
+          "PostgreSQL",
+          "Python"
+        ],
+        "rationale": "Salary transparency and the skills most frequently requested by employers improve relevance and response quality."
+      },
+      {
+        "action": "Screen and interview for the highest-signal skills first.",
+        "suggested_job_title": "Backend Engineer",
+        "suggested_salary_band": "$141,000 \u2013 $163,750 per year (median $150,000)",
+        "skills_to_prioritize": [
+          "AWS",
+          "Docker",
+          "Kubernetes"
+        ],
+        "rationale": "These skills appear most often in the 10 analysed postings and are the clearest market signal."
+      }
+    ],
+    "hiring_outlook": "Favourable",
+    "hiring_outlook_explanation": "A healthy volume of postings from multiple employers suggests a workable hiring market.",
+    "run_notes": [
+      "Request received: role='Engineer', location='Texas', seniority='any', work_mode='any'.",
+      "Clarity check: clarification required.",
+      "Clarification round 1 resumed with 2 answer(s) for field(s): location, role.",
+      "Clarity check: request is specific enough; no clarification required.",
+      "LLM is not configured. Deterministic search plan used.",
+      "Fetched 30 posting(s) from 3 successful API call(s); 20 duplicate(s) removed cumulatively.",
+      "Posting check: 10 relevant unique postings meet the target of 10.",
+      "Market analysis complete: 10 relevant posting(s), 10 salary observation(s), 6 skills.",
+      "Skills were counted once per posting using 6 canonical labels; posting ids are retained as evidence.",
+      "LLM skill discovery was not used; skills come from the deterministic taxonomy.",
+      "Brief generated deterministically because no LLM is configured.",
+      "All demand, compensation and skill counts are calculated in Python; LLM insights are interpretations of those numbers.",
+      "Confidence thresholds \u2014 High   = at least 20 analysed postings, at least 10 supporting postings, and          evidence in at least 30% of the sample. Medium = at least 10 analysed postings and at least 5 supporting postings. Low    = anything smaller or incomplete."
+    ],
+    "data_limitations": [
+      "Adzuna salary fields are treated as annual amounts; salaries parsed from descriptions are annualized with standard full-time assumptions.",
+      "Data source is a single jobs API (Adzuna); it may not cover every live vacancy, and duplicate or reposted adverts can affect counts.",
+      "No LLM was configured, so narrative text and recommendations were generated deterministically from calculated metrics."
+    ],
+    "evidence": [
+      {
+        "id": "sample-backend-engineer-1",
+        "title": "Backend Engineer",
+        "company": "Longhorn Systems",
+        "location": "Austin, Texas",
+        "url": "https://example.com/sample-jobs/1",
+        "posted_date": "2026-12-09T09:00:00Z"
+      },
+      {
+        "id": "sample-backend-engineer-2",
+        "title": "Backend Engineer",
+        "company": "Bluebonnet Cloud",
+        "location": "Austin, Texas",
+        "url": "https://example.com/sample-jobs/2",
+        "posted_date": "2026-12-08T09:00:00Z"
+      },
+      {
+        "id": "sample-backend-engineer-3",
+        "title": "Backend Engineer",
+        "company": "Austin Data Works",
+        "location": "Austin, Texas",
+        "url": "https://example.com/sample-jobs/3",
+        "posted_date": "2026-12-07T09:00:00Z"
+      },
+      {
+        "id": "sample-backend-engineer-4",
+        "title": "Backend Engineer",
+        "company": "Hill Country Tech",
+        "location": "Austin, Texas",
+        "url": "https://example.com/sample-jobs/4",
+        "posted_date": "2026-12-06T09:00:00Z"
+      },
+      {
+        "id": "sample-backend-engineer-5",
+        "title": "Backend Engineer",
+        "company": "Capitol Platforms",
+        "location": "Austin, Texas",
+        "url": "https://example.com/sample-jobs/5",
+        "posted_date": "2026-12-05T09:00:00Z"
+      },
+      {
+        "id": "sample-backend-engineer-6",
+        "title": "Backend Engineer",
+        "company": "River City Software",
+        "location": "Austin, Texas",
+        "url": "https://example.com/sample-jobs/6",
+        "posted_date": "2026-12-04T09:00:00Z"
+      },
+      {
+        "id": "sample-backend-engineer-7",
+        "title": "Backend Engineer",
+        "company": "Lone Star Fintech",
+        "location": "Austin, Texas",
+        "url": "https://example.com/sample-jobs/7",
+        "posted_date": "2026-12-03T09:00:00Z"
+      },
+      {
+        "id": "sample-backend-engineer-8",
+        "title": "Backend Engineer",
+        "company": "Colorado River Labs",
+        "location": "Austin, Texas",
+        "url": "https://example.com/sample-jobs/8",
+        "posted_date": "2026-12-02T09:00:00Z"
+      },
+      {
+        "id": "sample-backend-engineer-9",
+        "title": "Backend Engineer",
+        "company": "Bat City AI",
+        "location": "Austin, Texas",
+        "url": "https://example.com/sample-jobs/9",
+        "posted_date": "2026-12-01T09:00:00Z"
+      },
+      {
+        "id": "sample-backend-engineer-10",
+        "title": "Backend Engineer",
+        "company": "Congress Avenue Labs",
+        "location": "Austin, Texas",
+        "url": "https://example.com/sample-jobs/10",
+        "posted_date": "2026-12-00T09:00:00Z"
+      }
+    ],
+    "analyzed_posting_count": 10,
+    "generated_at": "2026-12-12T20:09:21.456579+00:00",
+    "generation_method": "deterministic_fallback"
+  }
+}

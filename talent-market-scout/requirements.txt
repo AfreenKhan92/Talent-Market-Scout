@@ -1,0 +1,22 @@
+# Core agent framework (LangGraph + LangChain are mandatory)
+langgraph>=1.0,<2.0
+langchain>=1.0,<2.0
+langchain-core>=1.0,<2.0
+
+# LLM provider integrations (pick one via LLM_PROVIDER in .env)
+langchain-openai>=1.0,<2.0
+langchain-google-genai>=3.0,<4.0
+langchain-anthropic>=1.0,<2.0
+
+# Data validation and configuration
+pydantic>=2.7,<3.0
+python-dotenv>=1.0,<2.0
+
+# Adzuna Jobs API client
+requests>=2.31,<3.0
+
+# Web interface
+streamlit>=1.40,<2.0
+
+# Tests
+pytest>=8.0,<9.0

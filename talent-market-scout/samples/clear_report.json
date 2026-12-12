@@ -1,0 +1,371 @@
+{
+  "sample_notice": "SIMULATED FIXTURE \u2014 Adzuna credentials were unavailable when this sample was generated. The job postings below are synthetic and must not be presented as real market evidence. The LangGraph workflow, analysis calculations and report format are real.",
+  "generated_at": "2026-12-12T20:09:21.402452+00:00",
+  "input": {
+    "role": "Data Analyst",
+    "location": "Bangalore, India",
+    "seniority": null,
+    "work_mode": null,
+    "currency": "INR",
+    "date_range": 30
+  },
+  "clarification": {
+    "required": false,
+    "questions": [],
+    "answers": {}
+  },
+  "report": {
+    "role": "Data Analyst",
+    "location": "Bangalore, India",
+    "summary": "12 unique relevant postings from 12 employers were found for Data Analyst in Bangalore, India. The most requested skill is SQL (12 of 12 postings). The median disclosed annual salary is \u20b91,325,000 (83% of postings disclosed usable salary).",
+    "demand": {
+      "total_postings": 12,
+      "unique_employers": 12,
+      "postings_last_14_days": 12,
+      "postings_last_30_days": 12,
+      "median_posting_age_days": 7.9,
+      "top_employers": [
+        {
+          "employer": "Northstar Retail",
+          "posting_count": 1
+        },
+        {
+          "employer": "Orbit Fintech",
+          "posting_count": 1
+        },
+        {
+          "employer": "Lumen Health",
+          "posting_count": 1
+        },
+        {
+          "employer": "Vertex Mobility",
+          "posting_count": 1
+        },
+        {
+          "employer": "Saffron Commerce",
+          "posting_count": 1
+        }
+      ]
+    },
+    "compensation": {
+      "target_currency": "INR",
+      "period": "annual",
+      "sample_size": 10,
+      "total_postings": 12,
+      "disclosure_rate": 0.8333,
+      "median": 1325000.0,
+      "p25": 1162500.0,
+      "p75": 1525000.0,
+      "excluded_missing": 2,
+      "excluded_predicted": 0,
+      "excluded_currency": 0,
+      "excluded_unparseable": 0,
+      "limitations": []
+    },
+    "top_skills": [
+      {
+        "skill": "SQL",
+        "posting_count": 12,
+        "share": 1.0,
+        "posting_ids": [
+          "sample-analytics-analyst-5",
+          "sample-business-data-analyst-3",
+          "sample-business-intelligence-analyst-8",
+          "sample-data-analyst-1",
+          "sample-data-analyst-10",
+          "sample-data-analyst-11",
+          "sample-data-analyst-12",
+          "sample-data-analyst-2",
+          "sample-data-analyst-4",
+          "sample-data-analyst-6",
+          "sample-data-analyst-7",
+          "sample-data-analyst-9"
+        ]
+      },
+      {
+        "skill": "Data Visualization",
+        "posting_count": 7,
+        "share": 0.5833,
+        "posting_ids": [
+          "sample-business-data-analyst-3",
+          "sample-business-intelligence-analyst-8",
+          "sample-data-analyst-1",
+          "sample-data-analyst-10",
+          "sample-data-analyst-12",
+          "sample-data-analyst-6",
+          "sample-data-analyst-9"
+        ]
+      },
+      {
+        "skill": "Python",
+        "posting_count": 7,
+        "share": 0.5833,
+        "posting_ids": [
+          "sample-data-analyst-1",
+          "sample-data-analyst-10",
+          "sample-data-analyst-12",
+          "sample-data-analyst-2",
+          "sample-data-analyst-4",
+          "sample-data-analyst-6",
+          "sample-data-analyst-9"
+        ]
+      },
+      {
+        "skill": "Communication",
+        "posting_count": 6,
+        "share": 0.5,
+        "posting_ids": [
+          "sample-business-data-analyst-3",
+          "sample-business-intelligence-analyst-8",
+          "sample-data-analyst-1",
+          "sample-data-analyst-12",
+          "sample-data-analyst-6",
+          "sample-data-analyst-9"
+        ]
+      },
+      {
+        "skill": "Excel",
+        "posting_count": 6,
+        "share": 0.5,
+        "posting_ids": [
+          "sample-analytics-analyst-5",
+          "sample-business-data-analyst-3",
+          "sample-data-analyst-1",
+          "sample-data-analyst-11",
+          "sample-data-analyst-7",
+          "sample-data-analyst-9"
+        ]
+      },
+      {
+        "skill": "Tableau",
+        "posting_count": 6,
+        "share": 0.5,
+        "posting_ids": [
+          "sample-business-data-analyst-3",
+          "sample-data-analyst-1",
+          "sample-data-analyst-10",
+          "sample-data-analyst-4",
+          "sample-data-analyst-7",
+          "sample-data-analyst-9"
+        ]
+      },
+      {
+        "skill": "Power BI",
+        "posting_count": 5,
+        "share": 0.4167,
+        "posting_ids": [
+          "sample-analytics-analyst-5",
+          "sample-business-intelligence-analyst-8",
+          "sample-data-analyst-11",
+          "sample-data-analyst-2",
+          "sample-data-analyst-4"
+        ]
+      },
+      {
+        "skill": "A/B Testing",
+        "posting_count": 2,
+        "share": 0.1667,
+        "posting_ids": [
+          "sample-data-analyst-10",
+          "sample-data-analyst-4"
+        ]
+      },
+      {
+        "skill": "Statistics",
+        "posting_count": 2,
+        "share": 0.1667,
+        "posting_ids": [
+          "sample-data-analyst-10",
+          "sample-data-analyst-4"
+        ]
+      },
+      {
+        "skill": "Attention to Detail",
+        "posting_count": 1,
+        "share": 0.0833,
+        "posting_ids": [
+          "sample-data-analyst-12"
+        ]
+      }
+    ],
+    "insights": [
+      {
+        "finding": "SQL is requested in 12 postings.",
+        "confidence": "Medium",
+        "supporting_posting_count": 12,
+        "explanation": "100% of the analysed postings mention SQL; supporting posting ids are included in the report."
+      },
+      {
+        "finding": "Data Visualization is requested in 7 postings.",
+        "confidence": "Medium",
+        "supporting_posting_count": 7,
+        "explanation": "58% of the analysed postings mention Data Visualization; supporting posting ids are included in the report."
+      },
+      {
+        "finding": "Python is requested in 7 postings.",
+        "confidence": "Medium",
+        "supporting_posting_count": 7,
+        "explanation": "58% of the analysed postings mention Python; supporting posting ids are included in the report."
+      },
+      {
+        "finding": "Median disclosed annual salary is \u20b91,325,000.",
+        "confidence": "Medium",
+        "supporting_posting_count": 10,
+        "explanation": "Calculated from 10 usable salary observation(s), 83% of postings."
+      },
+      {
+        "finding": "12 unique employers posted 12 relevant roles.",
+        "confidence": "Medium",
+        "supporting_posting_count": 12,
+        "explanation": "Employer breadth is based on normalized employer names in the analysed postings."
+      }
+    ],
+    "recommendations": [
+      {
+        "action": "Publish a transparent salary band and prioritise the most requested skills.",
+        "suggested_job_title": "Data Analyst",
+        "suggested_salary_band": "\u20b91,162,500 \u2013 \u20b91,525,000 per year (median \u20b91,325,000)",
+        "skills_to_prioritize": [
+          "SQL",
+          "Data Visualization",
+          "Python",
+          "Communication",
+          "Excel"
+        ],
+        "rationale": "Salary transparency and the skills most frequently requested by employers improve relevance and response quality."
+      },
+      {
+        "action": "Screen and interview for the highest-signal skills first.",
+        "suggested_job_title": "Data Analyst",
+        "suggested_salary_band": "\u20b91,162,500 \u2013 \u20b91,525,000 per year (median \u20b91,325,000)",
+        "skills_to_prioritize": [
+          "SQL",
+          "Data Visualization",
+          "Python"
+        ],
+        "rationale": "These skills appear most often in the 12 analysed postings and are the clearest market signal."
+      }
+    ],
+    "hiring_outlook": "Favourable",
+    "hiring_outlook_explanation": "A healthy volume of postings from multiple employers suggests a workable hiring market.",
+    "run_notes": [
+      "Request received: role='Data Analyst', location='Bangalore, India', seniority='any', work_mode='any'.",
+      "Clarity check: request is specific enough; no clarification required.",
+      "LLM is not configured. Deterministic search plan used.",
+      "Fetched 48 posting(s) from 4 successful API call(s); 36 duplicate(s) removed cumulatively.",
+      "Posting check: 12 relevant unique postings meet the target of 10.",
+      "Market analysis complete: 12 relevant posting(s), 10 salary observation(s), 17 skills.",
+      "Skills were counted once per posting using 17 canonical labels; posting ids are retained as evidence.",
+      "LLM skill discovery was not used; skills come from the deterministic taxonomy.",
+      "Brief generated deterministically because no LLM is configured.",
+      "All demand, compensation and skill counts are calculated in Python; LLM insights are interpretations of those numbers.",
+      "Confidence thresholds \u2014 High   = at least 20 analysed postings, at least 10 supporting postings, and          evidence in at least 30% of the sample. Medium = at least 10 analysed postings and at least 5 supporting postings. Low    = anything smaller or incomplete."
+    ],
+    "data_limitations": [
+      "Adzuna salary fields are treated as annual amounts; salaries parsed from descriptions are annualized with standard full-time assumptions.",
+      "Data source is a single jobs API (Adzuna); it may not cover every live vacancy, and duplicate or reposted adverts can affect counts.",
+      "No LLM was configured, so narrative text and recommendations were generated deterministically from calculated metrics."
+    ],
+    "evidence": [
+      {
+        "id": "sample-data-analyst-1",
+        "title": "Data Analyst",
+        "company": "Northstar Retail",
+        "location": "Bangalore, India",
+        "url": "https://example.com/sample-jobs/1",
+        "posted_date": "2026-12-10T08:00:00Z"
+      },
+      {
+        "id": "sample-data-analyst-2",
+        "title": "Data Analyst",
+        "company": "Orbit Fintech",
+        "location": "Bangalore, India",
+        "url": "https://example.com/sample-jobs/2",
+        "posted_date": "2026-12-09T09:30:00Z"
+      },
+      {
+        "id": "sample-business-data-analyst-3",
+        "title": "Business Data Analyst",
+        "company": "Lumen Health",
+        "location": "Bangalore, India",
+        "url": "https://example.com/sample-jobs/3",
+        "posted_date": "2026-12-08T11:00:00Z"
+      },
+      {
+        "id": "sample-data-analyst-4",
+        "title": "Data Analyst",
+        "company": "Vertex Mobility",
+        "location": "Bangalore, India",
+        "url": "https://example.com/sample-jobs/4",
+        "posted_date": "2026-12-07T12:00:00Z"
+      },
+      {
+        "id": "sample-analytics-analyst-5",
+        "title": "Analytics Analyst",
+        "company": "Saffron Commerce",
+        "location": "Bangalore, India",
+        "url": "https://example.com/sample-jobs/5",
+        "posted_date": "2026-12-06T07:45:00Z"
+      },
+      {
+        "id": "sample-data-analyst-6",
+        "title": "Data Analyst",
+        "company": "Bluewave Media",
+        "location": "Bangalore, India",
+        "url": "https://example.com/sample-jobs/6",
+        "posted_date": "2026-12-05T10:15:00Z"
+      },
+      {
+        "id": "sample-data-analyst-7",
+        "title": "Data Analyst",
+        "company": "Kite Logistics",
+        "location": "Bangalore, India",
+        "url": "https://example.com/sample-jobs/7",
+        "posted_date": "2026-12-04T14:00:00Z"
+      },
+      {
+        "id": "sample-business-intelligence-analyst-8",
+        "title": "Business Intelligence Analyst",
+        "company": "Aster Energy",
+        "location": "Bangalore, India",
+        "url": "https://example.com/sample-jobs/8",
+        "posted_date": "2026-12-03T08:30:00Z"
+      },
+      {
+        "id": "sample-data-analyst-9",
+        "title": "Data Analyst",
+        "company": "Cedar Education",
+        "location": "Bangalore, India",
+        "url": "https://example.com/sample-jobs/9",
+        "posted_date": "2026-12-02T16:20:00Z"
+      },
+      {
+        "id": "sample-data-analyst-10",
+        "title": "Data Analyst",
+        "company": "Mint Payments",
+        "location": "Bangalore, India",
+        "url": "https://example.com/sample-jobs/10",
+        "posted_date": "2026-12-01T09:00:00Z"
+      },
+      {
+        "id": "sample-data-analyst-11",
+        "title": "Data Analyst",
+        "company": "Harbour Travel",
+        "location": "Bangalore, India",
+        "url": "https://example.com/sample-jobs/11",
+        "posted_date": "2026-11-30T13:10:00Z"
+      },
+      {
+        "id": "sample-data-analyst-12",
+        "title": "Data Analyst",
+        "company": "Pine Labs",
+        "location": "Bangalore, India",
+        "url": "https://example.com/sample-jobs/12",
+        "posted_date": "2026-11-29T08:00:00Z"
+      }
+    ],
+    "analyzed_posting_count": 12,
+    "generated_at": "2026-12-12T20:09:21.394276+00:00",
+    "generation_method": "deterministic_fallback"
+  }
+}

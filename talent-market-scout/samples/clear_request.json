@@ -1,0 +1,16 @@
+{
+  "sample_notice": "SIMULATED FIXTURE \u2014 Adzuna credentials were unavailable when this sample was generated. The job postings below are synthetic and must not be presented as real market evidence. The LangGraph workflow, analysis calculations and report format are real.",
+  "input": {
+    "role": "Data Analyst",
+    "location": "Bangalore, India",
+    "seniority": null,
+    "work_mode": null,
+    "currency": "INR",
+    "date_range": 30
+  },
+  "clarification": {
+    "required": false,
+    "questions": [],
+    "answers": {}
+  }
+}
